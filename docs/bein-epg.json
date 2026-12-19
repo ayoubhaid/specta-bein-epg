@@ -6,11 +6,11 @@
   "apiBase": "https://www.beinsports.com/api/opta",
   "region": "en-mena",
   "timezone": "UTC",
-  "generatedAt": "2026-12-19T12:00:33.376Z",
+  "generatedAt": "2026-12-19T17:01:05.291Z",
   "coverage": {
     "daysRequested": 5,
     "channelsFound": 40,
-    "programmesFound": 2670,
+    "programmesFound": 2669,
     "successfulRequests": 200,
     "failedRequests": 0
   },
@@ -20430,52 +20430,42 @@
           "source": "bein_mena"
         },
         {
-          "id": "E24D9C11-A8B4-4C7F-AD3E-B3364FB6D5A2:1797681600000:inter vs arsenal - uefa women’s champions league 2026/2027 - md6",
-          "title": "Inter vs Arsenal - UEFA Women’s Champions League 2026/2027 - MD6",
-          "description": "Internazionale Femminile vs Arsenal Women\r\nUEFA Women's Champions League\r\nSeason 2026/2027\r\nU-Power Stadium Stadium",
-          "start": "2026-12-19T12:00:00.000Z",
-          "end": "2026-12-19T13:45:00.000Z",
-          "startEpochSeconds": 1797681600,
-          "endEpochSeconds": 1797687900,
-          "source": "bein_mena"
-        },
-        {
-          "id": "E24D9C11-A8B4-4C7F-AD3E-B3364FB6D5A2:1797687900000:auxerre vs toulouse - french ligue 1 2026/2027 - week 14",
-          "title": "Auxerre vs Toulouse - French Ligue 1 2026/2027 - Week 14",
-          "description": "Auxerre have won only two of their last 13 matches against Toulouse in all competitions, with those victories coming in February 2021 in Ligue 2  and in September 2025 in Ligue 1. Auxerre have lost only four of their 27 Ligue 1 home games against Toulouse. However, it was against Toulouse that Auxerre suffered their heaviest home defeat in the top",
-          "start": "2026-12-19T13:45:00.000Z",
-          "end": "2026-12-19T15:45:00.000Z",
-          "startEpochSeconds": 1797687900,
-          "endEpochSeconds": 1797695100,
-          "source": "bein_mena"
-        },
-        {
-          "id": "E24D9C11-A8B4-4C7F-AD3E-B3364FB6D5A2:1797695100000:nice vs lens - french ligue 1 2026/2027 - week 14",
-          "title": "Nice vs Lens - French Ligue 1 2026/2027 - Week 14",
-          "description": "There have been 14 goalless draws in 96 Ligue 1 meetings between Nice and Lens with only three fixtures seeing more 0-0 draws in the history of the competition: Metz vs Nantes, Lens vs Monaco  and Bordeaux vs Marseille. Nice are unbeaten in their last 10 home Ligue 1 matches against Lens, their longest such run against the Sang et Or in the top fli",
-          "start": "2026-12-19T15:45:00.000Z",
-          "end": "2026-12-19T17:30:00.000Z",
-          "startEpochSeconds": 1797695100,
-          "endEpochSeconds": 1797701400,
-          "source": "bein_mena"
-        },
-        {
-          "id": "E24D9C11-A8B4-4C7F-AD3E-B3364FB6D5A2:1797701400000:la liga highlights 2026/2027 ep.16",
-          "title": "La Liga Highlights 2026/2027 EP.16",
-          "description": "\"A highlight show that include each game played on Friday, Saturday and Sunday.LALIGA includes special video presentations of the best goal, the best save and the best player of the day.\"",
-          "start": "2026-12-19T17:30:00.000Z",
-          "end": "2026-12-19T18:00:00.000Z",
-          "startEpochSeconds": 1797701400,
-          "endEpochSeconds": 1797703200,
-          "source": "bein_mena"
-        },
-        {
-          "id": "E24D9C11-A8B4-4C7F-AD3E-B3364FB6D5A2:1797703200000:freetour la liga",
+          "id": "E24D9C11-A8B4-4C7F-AD3E-B3364FB6D5A2:1797681600000:freetour la liga",
           "title": "Freetour La Liga",
           "description": "\"International players guide audiences through their city, stadium, favourite places, local food and matchday routine.A unique vision of the community around each LALIGA club.\"",
-          "start": "2026-12-19T18:00:00.000Z",
+          "start": "2026-12-19T12:00:00.000Z",
+          "end": "2026-12-19T12:20:00.000Z",
+          "startEpochSeconds": 1797681600,
+          "endEpochSeconds": 1797682800,
+          "source": "bein_mena"
+        },
+        {
+          "id": "E24D9C11-A8B4-4C7F-AD3E-B3364FB6D5A2:1797682800000:birmingham city vs west ham united - efl - english football league  skybet - championship 2026/2027",
+          "title": "Birmingham City vs West Ham United - EFL - English Football League  SkyBet - Championship 2026/2027",
+          "description": "The English Football League Championship is the highest division of the English Football League (EFL) and second-highest overall in the English football league system after the Premier League. The best of the week’s matches are live and exclusive only on beIN.",
+          "start": "2026-12-19T12:20:00.000Z",
+          "end": "2026-12-19T14:30:00.000Z",
+          "startEpochSeconds": 1797682800,
+          "endEpochSeconds": 1797690600,
+          "source": "bein_mena"
+        },
+        {
+          "id": "E24D9C11-A8B4-4C7F-AD3E-B3364FB6D5A2:1797690600000:auxerre vs toulouse - french ligue 1 2026/2027 - week 14",
+          "title": "Auxerre vs Toulouse - French Ligue 1 2026/2027 - Week 14",
+          "description": "Auxerre have won only two of their last 13 matches against Toulouse in all competitions, with those victories coming in February 2021 in Ligue 2  and in September 2025 in Ligue 1. Auxerre have lost only four of their 27 Ligue 1 home games against Toulouse. However, it was against Toulouse that Auxerre suffered their heaviest home defeat in the top",
+          "start": "2026-12-19T14:30:00.000Z",
+          "end": "2026-12-19T16:30:00.000Z",
+          "startEpochSeconds": 1797690600,
+          "endEpochSeconds": 1797697800,
+          "source": "bein_mena"
+        },
+        {
+          "id": "E24D9C11-A8B4-4C7F-AD3E-B3364FB6D5A2:1797697800000:nice vs lens - french ligue 1 2026/2027 - week 14",
+          "title": "Nice vs Lens - French Ligue 1 2026/2027 - Week 14",
+          "description": "There have been 14 goalless draws in 96 Ligue 1 meetings between Nice and Lens with only three fixtures seeing more 0-0 draws in the history of the competition: Metz vs Nantes, Lens vs Monaco  and Bordeaux vs Marseille. Nice are unbeaten in their last 10 home Ligue 1 matches against Lens, their longest such run against the Sang et Or in the top fli",
+          "start": "2026-12-19T16:30:00.000Z",
           "end": "2026-12-19T18:20:00.000Z",
-          "startEpochSeconds": 1797703200,
+          "startEpochSeconds": 1797697800,
           "endEpochSeconds": 1797704400,
           "source": "bein_mena"
         },
