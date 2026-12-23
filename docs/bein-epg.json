@@ -6,13 +6,13 @@
   "apiBase": "https://www.beinsports.com/api/opta",
   "region": "en-mena",
   "timezone": "UTC",
-  "generatedAt": "2026-12-23T13:42:58.634Z",
+  "generatedAt": "2026-12-23T22:55:23.236Z",
   "coverage": {
     "daysRequested": 5,
     "channelsFound": 40,
-    "programmesFound": 2698,
-    "successfulRequests": 199,
-    "failedRequests": 1
+    "programmesFound": 2702,
+    "successfulRequests": 200,
+    "failedRequests": 0
   },
   "channels": [
     {
@@ -4337,8 +4337,18 @@
           "title": "Dallas vs Golden State - NBA Season - 2026",
           "description": "The 2026–27 NBA season is the 81st season of the National Basketball Association. The current NBA champions are the New York Knicks. The regular season runs from October 20, 2026, to April 11, 2027.",
           "start": "2026-12-24T02:00:00.000Z",
-          "end": "2026-12-24T04:00:00.000Z",
+          "end": "2026-12-24T03:30:00.000Z",
           "startEpochSeconds": 1798077600,
+          "endEpochSeconds": 1798083000,
+          "source": "bein_mena"
+        },
+        {
+          "id": "846C79D6-18F8-4A4D-ACFA-2C18DCCB6398:1798083000000:premier padel highlights 2026 - finals",
+          "title": "Premier Padel Highlights 2026 - Finals",
+          "description": "Highlights from the Miami P1, held in Miami, USA, from 22–29 March. Staged at the Miami Beach Convention Center, this Premier Padel P1 event features men’s and women’s main-draw action through to the finals. As a P1 tournament, it offers 1,000 ranking points to the winners and a total prize fund of €479,068.",
+          "start": "2026-12-24T03:30:00.000Z",
+          "end": "2026-12-24T04:00:00.000Z",
+          "startEpochSeconds": 1798083000,
           "endEpochSeconds": 1798084800,
           "source": "bein_mena"
         },
@@ -4373,22 +4383,32 @@
           "source": "bein_mena"
         },
         {
-          "id": "846C79D6-18F8-4A4D-ACFA-2C18DCCB6398:1798099200000:new york vs cleveland - nba season - 2026",
-          "title": "New York vs Cleveland - NBA Season - 2026",
-          "description": "The 2026–27 NBA season is the 81st season of the National Basketball Association. The current NBA champions are the New York Knicks. The regular season runs from October 20, 2026, to April 11, 2027.",
+          "id": "846C79D6-18F8-4A4D-ACFA-2C18DCCB6398:1798099200000:us open tennis championships 2026 review",
+          "title": "US OPEN TENNIS CHAMPIONSHIPS 2026 REVIEW",
+          "description": "All the stories from the 146th edition of the US Open, the fourth and final tennis major of 2026.",
           "start": "2026-12-24T08:00:00.000Z",
-          "end": "2026-12-24T10:00:00.000Z",
+          "end": "2026-12-24T09:00:00.000Z",
           "startEpochSeconds": 1798099200,
-          "endEpochSeconds": 1798106400,
+          "endEpochSeconds": 1798102800,
           "source": "bein_mena"
         },
         {
-          "id": "846C79D6-18F8-4A4D-ACFA-2C18DCCB6398:1798106400000:detroit vs oklahoma city - nba season - 2026",
+          "id": "846C79D6-18F8-4A4D-ACFA-2C18DCCB6398:1798102800000:new york vs cleveland - nba season - 2026",
+          "title": "New York vs Cleveland - NBA Season - 2026",
+          "description": "The 2026–27 NBA season is the 81st season of the National Basketball Association. The current NBA champions are the New York Knicks. The regular season runs from October 20, 2026, to April 11, 2027.",
+          "start": "2026-12-24T09:00:00.000Z",
+          "end": "2026-12-24T10:30:00.000Z",
+          "startEpochSeconds": 1798102800,
+          "endEpochSeconds": 1798108200,
+          "source": "bein_mena"
+        },
+        {
+          "id": "846C79D6-18F8-4A4D-ACFA-2C18DCCB6398:1798108200000:detroit vs oklahoma city - nba season - 2026",
           "title": "Detroit vs Oklahoma City - NBA Season - 2026",
           "description": "The 2026–27 NBA season is the 81st season of the National Basketball Association. The current NBA champions are the New York Knicks. The regular season runs from October 20, 2026, to April 11, 2027.",
-          "start": "2026-12-24T10:00:00.000Z",
+          "start": "2026-12-24T10:30:00.000Z",
           "end": "2026-12-24T12:00:00.000Z",
-          "startEpochSeconds": 1798106400,
+          "startEpochSeconds": 1798108200,
           "endEpochSeconds": 1798113600,
           "source": "bein_mena"
         },
@@ -4407,8 +4427,18 @@
           "title": "Detroit Lions @ Minnesota Vikings - NFL -National Football League  - 2026/27",
           "description": "The National Football League (NFL) is composed of 32 teams and it is divided equally between the American Football Conference (AFC) and the National Football Conference (NFC). The NFL season culminates in the Super Bowl which is played in early February between the winners of the AFC and NFC championship games.",
           "start": "2026-12-24T12:30:00.000Z",
-          "end": "2026-12-24T15:30:00.000Z",
+          "end": "2026-12-24T14:35:00.000Z",
           "startEpochSeconds": 1798115400,
+          "endEpochSeconds": 1798122900,
+          "source": "bein_mena"
+        },
+        {
+          "id": "846C79D6-18F8-4A4D-ACFA-2C18DCCB6398:1798122900000:en t100 2026 highlights | e9 - qatar",
+          "title": "EN T100 2026 Highlights | E9 - Qatar",
+          "description": "T100 2026 Highlights",
+          "start": "2026-12-24T14:35:00.000Z",
+          "end": "2026-12-24T15:30:00.000Z",
+          "startEpochSeconds": 1798122900,
           "endEpochSeconds": 1798126200,
           "source": "bein_mena"
         },
@@ -4447,8 +4477,18 @@
           "title": "New York vs Cleveland - NBA Season - 2026",
           "description": "The 2026–27 NBA season is the 81st season of the National Basketball Association. The current NBA champions are the New York Knicks. The regular season runs from October 20, 2026, to April 11, 2027.",
           "start": "2026-12-24T18:30:00.000Z",
-          "end": "2026-12-24T20:30:00.000Z",
+          "end": "2026-12-24T20:00:00.000Z",
           "startEpochSeconds": 1798137000,
+          "endEpochSeconds": 1798142400,
+          "source": "bein_mena"
+        },
+        {
+          "id": "846C79D6-18F8-4A4D-ACFA-2C18DCCB6398:1798142400000:billie jean king cup 2026 - review",
+          "title": "Billie Jean King Cup 2026 - Review",
+          "description": "From Shenzhen, China, eight elite nations compete in the premier team event in women's tennis. Watch as the world’s top players battle head-to-head for the ultimate international title.",
+          "start": "2026-12-24T20:00:00.000Z",
+          "end": "2026-12-24T20:30:00.000Z",
+          "startEpochSeconds": 1798142400,
           "endEpochSeconds": 1798144200,
           "source": "bein_mena"
         },
