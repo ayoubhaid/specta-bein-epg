@@ -6,7 +6,7 @@
   "apiBase": "https://www.beinsports.com/api/opta",
   "region": "en-mena",
   "timezone": "UTC",
-  "generatedAt": "2026-12-31T14:28:41.471Z",
+  "generatedAt": "2026-12-31T23:34:08.024Z",
   "coverage": {
     "daysRequested": 5,
     "channelsFound": 40,
